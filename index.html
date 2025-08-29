@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jacob Bell – Portfolio</title>
+  <style>
+    
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9fafc;
+      color: #333;
+      line-height: 1.6;
+      padding: 40px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      color: #111;
+    }
+
+    p {
+      margin-top: 10px;
+      font-size: 1.1em;
+      color: #555;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+
+    .card h2 {
+      font-size: 1.4em;
+      margin-bottom: 10px;
+      color: #0066cc;
+    }
+
+    .card p {
+      font-size: 0.95em;
+      color: #444;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Jacob Bell – Portfolio</h1>
+    <p>Welcome! Here are some of my projects and analyses.</p>
+  </header>
+
+  <main class="projects">
+    <a href="underdogFantasyAnalysis/">
+      <div class="card">
+        <h2>📊 Underdog Fantasy Analysis</h2>
+        <p>A statistical analysis of Underdog Fantasy Football data, exploring trends and insights for better drafting.</p>
+      </div>
+    </a>
+
+    <a href="myNextProject/">
+      <div class="card">
+        <h2>💻 My Next Project</h2>
+        <p>Placeholder for another analysis, visualization, or coding project.</p>
+      </div>
+    </a>
+  </main>
+</body>
+</html>
